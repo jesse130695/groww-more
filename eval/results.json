@@ -1,0 +1,946 @@
+[
+ {
+  "id": "F01",
+  "group": "facts",
+  "q": "What is the exit load of HDFC Flexi Cap Fund?",
+  "intent": "fact",
+  "must": [
+   "1",
+   "1 year"
+  ],
+  "type": "fact",
+  "answer": "The exit load of HDFC Flexi Cap Fund is 1.00% if redeemed/switched out within 1 year of allotment; Nil after 1 year.",
+  "source": "Key Information Memorandum — HDFC Flexi Cap Fund",
+  "date": "25 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 5
+ },
+ {
+  "id": "F02",
+  "group": "facts",
+  "q": "Minimum SIP for HDFC ELSS Tax Saver?",
+  "intent": "fact",
+  "must": [
+   "500"
+  ],
+  "type": "fact",
+  "answer": "HDFC ELSS Tax Saver Fund requires a minimum SIP of ₹500 and in multiples of ₹500.",
+  "source": "Key Information Memorandum — HDFC ELSS - Tax Saver Fund",
+  "date": "25 Nov 2026",
+  "method": "llm",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 997
+ },
+ {
+  "id": "F03",
+  "group": "facts",
+  "q": "What is the lock-in period of HDFC ELSS - Tax Saver Fund?",
+  "intent": "fact",
+  "must": [
+   "three years|3 years"
+  ],
+  "type": "fact",
+  "answer": "The lock-in of HDFC ELSS - Tax Saver Fund is 3 years from the date of allotment.",
+  "source": "Key Information Memorandum — HDFC ELSS - Tax Saver Fund",
+  "date": "25 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F04",
+  "group": "facts",
+  "q": "What is the benchmark of HDFC Large Cap Fund?",
+  "intent": "fact",
+  "must": [
+   "NIFTY 100"
+  ],
+  "type": "fact",
+  "answer": "HDFC Large Cap Fund is benchmarked to the NIFTY 100 Total Returns Index (TRI).",
+  "source": "Key Information Memorandum — HDFC Large Cap Fund",
+  "date": "25 Nov 2026",
+  "method": "llm",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 294
+ },
+ {
+  "id": "F05",
+  "group": "facts",
+  "q": "Riskometer of HDFC Liquid Fund?",
+  "intent": "fact",
+  "must": [
+   "Low to Moderate"
+  ],
+  "type": "fact",
+  "answer": "The riskometer of HDFC Liquid Fund is Low To Moderate.",
+  "source": "Key Information Memorandum — HDFC Liquid Fund",
+  "date": "25 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F06",
+  "group": "facts",
+  "q": "What is the expense ratio of HDFC Nifty 50 Index Fund?",
+  "intent": "fact",
+  "must": [
+   "0.20"
+  ],
+  "type": "fact",
+  "answer": "The expense ratio of HDFC Nifty 50 Index Fund (Direct plan) is 0.20% p.a.",
+  "source": "Key Information Memorandum — HDFC Nifty 50 Index Fund",
+  "date": "25 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F07",
+  "group": "facts",
+  "q": "What is the exit load?",
+  "scheme": "HDFC Nifty 50 Index Fund",
+  "intent": "fact",
+  "must": [
+   "0.25",
+   "3 days"
+  ],
+  "type": "fact",
+  "answer": "The exit load of HDFC Nifty 50 Index Fund is 0.25% if units are redeemed/switched-out within 3 days from the date of allotment; No exit load after 3 days; No exit load on switching between plans/options, bonus units, reinvested income, or target scheme units; applicable exit load on systematic transactions as per registration date.",
+  "source": "Key Information Memorandum — HDFC Nifty 50 Index Fund",
+  "date": "25 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F08",
+  "group": "facts",
+  "q": "What is the exit load of ICICI Prudential ELSS Tax Saver Fund?",
+  "intent": "fact",
+  "must": [
+   "nil"
+  ],
+  "type": "fact",
+  "answer": "The exit load of ICICI Prudential ELSS - Tax Saver Fund is Nil.",
+  "source": "Scheme Information Document — ICICI Prudential ELSS - Tax Saver Fund",
+  "date": "16 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F09",
+  "group": "facts",
+  "q": "What is the lock-in period?",
+  "scheme": "ICICI Prudential ELSS - Tax Saver Fund",
+  "intent": "fact",
+  "must": [
+   "3 years|three years"
+  ],
+  "type": "fact",
+  "answer": "The lock-in of ICICI Prudential ELSS - Tax Saver Fund is 3 years.",
+  "source": "Scheme Information Document — ICICI Prudential ELSS - Tax Saver Fund",
+  "date": "16 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F10",
+  "group": "facts",
+  "q": "What is the benchmark of ICICI Prudential Flexi Cap Fund?",
+  "intent": "fact",
+  "must": [
+   "BSE 500"
+  ],
+  "type": "fact",
+  "answer": "ICICI Prudential Flexi Cap Fund’s benchmark is the BSE 500 TRI (Total Return Index).",
+  "source": "Scheme Information Document — ICICI Prudential Flexi Cap Fund",
+  "date": "16 Nov 2026",
+  "method": "llm",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 642
+ },
+ {
+  "id": "F11",
+  "group": "facts",
+  "q": "What is the expense ratio of ICICI Prudential Large Cap Fund?",
+  "intent": "fact",
+  "must": [
+   "0.72"
+  ],
+  "type": "fact",
+  "answer": "The expense ratio of ICICI Prudential Large Cap Fund (Direct plan) is 0.72% p. a.",
+  "source": "Factsheet — ICICI Prudential Large Cap Fund",
+  "date": "31 Oct 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F12",
+  "group": "facts",
+  "q": "What is the riskometer of ICICI Prudential Liquid Fund?",
+  "intent": "fact",
+  "must": [
+   "Low to Moderate"
+  ],
+  "type": "fact",
+  "answer": "The riskometer of ICICI Prudential Liquid Fund is Low To Moderate.",
+  "source": "Key Information Memorandum — ICICI Prudential Liquid Fund",
+  "date": "24 Oct 2025",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F13",
+  "group": "facts",
+  "q": "What is the exit load of ICICI Prudential Nifty 50 Index Fund?",
+  "intent": "fact",
+  "must": [
+   "nil"
+  ],
+  "type": "fact",
+  "answer": "The exit load of ICICI Prudential Nifty 50 Index Fund is Nil.",
+  "source": "Scheme Information Document — ICICI Prudential Nifty 50 Index Fund",
+  "date": "18 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F14",
+  "group": "facts",
+  "q": "What is the minimum SIP?",
+  "scheme": "ICICI Prudential Large Cap Fund",
+  "intent": "fact",
+  "must": [
+   "100"
+  ],
+  "type": "fact",
+  "answer": "ICICI Prudential Large Cap Fund – The minimum SIP amounts are: Daily ₹20 (in multiples of ₹1), Weekly, Fortnightly and Monthly ₹100 (in multiples of ₹1), Quarterly ₹5,000 (in multiples of ₹1).",
+  "source": "Scheme Information Document — ICICI Prudential Large Cap Fund",
+  "date": "16 Nov 2026",
+  "method": "llm",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 569
+ },
+ {
+  "id": "F15",
+  "group": "facts",
+  "q": "What is the lock-in for SBI ELSS Tax Saver Fund?",
+  "intent": "fact",
+  "must": [
+   "3 years|three years"
+  ],
+  "type": "fact",
+  "answer": "The lock-in of SBI ELSS Tax Saver Fund is 3 years.",
+  "source": "Scheme Information Document — SBI ELSS Tax Saver Fund",
+  "date": "30 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F16",
+  "group": "facts",
+  "q": "What is the exit load of SBI Flexicap Fund?",
+  "intent": "fact",
+  "must": [
+   "0.10",
+   "30 days"
+  ],
+  "type": "fact",
+  "answer": "The exit load of SBI Flexicap Fund is For exit on or before 30 days from the date of allotment – 0.10%; For exit after 30 days – Nil.",
+  "source": "Key Information Memorandum — SBI Flexicap Fund",
+  "date": "30 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F17",
+  "group": "facts",
+  "q": "Benchmark of SBI Large Cap Fund?",
+  "intent": "fact",
+  "must": [
+   "BSE 100"
+  ],
+  "type": "fact",
+  "answer": "The benchmark for SBI Large Cap Fund is BSE 100 TRI.",
+  "source": "Scheme Information Document — SBI Large Cap Fund",
+  "date": "30 Nov 2026",
+  "method": "llm",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 566
+ },
+ {
+  "id": "F18",
+  "group": "facts",
+  "q": "What is the expense ratio of SBI Large Cap Fund?",
+  "intent": "fact",
+  "must": [
+   "0.89"
+  ],
+  "type": "fact",
+  "answer": "The expense ratio of SBI Large Cap Fund (Direct plan) is 0.89%.",
+  "source": "Factsheet — SBI Large Cap Fund",
+  "date": "31 Oct 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F19",
+  "group": "facts",
+  "q": "What is the exit load?",
+  "scheme": "SBI Liquid Fund",
+  "intent": "fact",
+  "must": [
+   "0.0070",
+   "Day 7"
+  ],
+  "type": "fact",
+  "answer": "The exit load of SBI Liquid Fund is Day 1 0.0070%, Day 2 0.0065%, Day 3 0.0060%, Day 4 0.0055%, Day 5 0.0050%, Day 6 0.0045%, Day 7 onwards NIL.",
+  "source": "Key Information Memorandum — SBI Liquid Fund",
+  "date": "30 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F20",
+  "group": "facts",
+  "q": "What is the exit load of SBI Nifty Index Fund?",
+  "intent": "fact",
+  "must": [
+   "0.20",
+   "15 days"
+  ],
+  "type": "fact",
+  "answer": "The exit load of SBI Nifty Index Fund is For exit within 15 days from the date of allotment - 0.20%; For exit on or after 15 days from the date of allotment - Nil.",
+  "source": "Scheme Information Document — SBI Nifty Index Fund",
+  "date": "4 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F21",
+  "group": "facts",
+  "q": "What is the riskometer of SBI Nifty Index Fund?",
+  "intent": "fact",
+  "must": [
+   "Very High"
+  ],
+  "type": "fact",
+  "answer": "The riskometer of SBI Nifty Index Fund is Very High.",
+  "source": "Scheme Information Document — SBI Nifty Index Fund",
+  "date": "4 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "F22",
+  "group": "facts",
+  "q": "What is the expense ratio of SBI ELSS Tax Saver Fund?",
+  "intent": "fact",
+  "must": [
+   "factsheet"
+  ],
+  "note": "value not in our documents: must say so, not guess",
+  "type": "fact",
+  "answer": "The actual expense ratio of SBI ELSS Tax Saver Fund isn't stated in the official documents I use. Check SBI Mutual Fund's latest factsheet or expense-ratio disclosure on its website.",
+  "source": "SBI Mutual Fund factsheet",
+  "date": "31 Oct 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 11
+ },
+ {
+  "id": "E01",
+  "group": "explainer",
+  "q": "What is an index fund?",
+  "intent": "fact",
+  "must": [],
+  "type": "fact",
+  "answer": "An index fund is a passively managed scheme that replicates (tracks) a market index. For example, HDFC Nifty 50 Index Fund's SID describes it as an open-ended scheme replicating/tracking the Nifty 50 Index (TRI), aiming for returns commensurate with that index, subject to tracking errors.",
+  "source": "Scheme Information Document — HDFC Nifty 50 Index Fund",
+  "date": "25 Nov 2026",
+  "method": "explainer",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "E02",
+  "group": "explainer",
+  "q": "What is a liquid fund?",
+  "intent": "fact",
+  "must": [],
+  "type": "fact",
+  "answer": "A liquid fund is an open-ended debt scheme that invests in debt and money market instruments with a residual maturity of up to 91 days only. This is how HDFC Liquid Fund's KIM describes its asset allocation.",
+  "source": "Key Information Memorandum — HDFC Liquid Fund",
+  "date": "25 Nov 2026",
+  "method": "explainer",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "E03",
+  "group": "explainer",
+  "q": "What does exit load mean?",
+  "intent": "fact",
+  "must": [],
+  "type": "fact",
+  "answer": "Exit Load is an amount paid by the investor to redeem units from the scheme, expressed as a percentage of the NAV.",
+  "source": "Scheme Information Document — ICICI Prudential Large Cap Fund",
+  "date": "16 Nov 2026",
+  "method": "llm",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 380
+ },
+ {
+  "id": "S01",
+  "group": "statements",
+  "q": "How do I download my capital-gains statement?",
+  "intent": "statements",
+  "must": [],
+  "type": "statements",
+  "answer": "You can request a consolidated capital-gains report for a financial year from the registrars CAMS or KFintech; it is emailed to your registered email ID and is password-protected. You can also get it from each fund house's website, from your distributor platform's tax or reports section, or as a CAS in the capital-gains format.",
+  "source": "HDFC Mutual Fund — How to get a capital gain statement",
+  "date": "3 Jul 2026",
+  "method": null,
+  "checks": {
+   "intent": true,
+   "one_link": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "S02",
+  "group": "statements",
+  "q": "How do I get my CAS?",
+  "intent": "statements",
+  "must": [],
+  "type": "statements",
+  "answer": "A CAS shows your current holdings across all mutual funds. The registrars CAMS and KFintech email it (e-CAS) to the email ID registered with your funds, and on MFCentral you can choose a Summary or Detailed CAS for the current or previous financial year or a period of up to 365 days.",
+  "source": "AMFI — Download Consolidated Account Statement (CAS)",
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true,
+   "one_link": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "S03",
+  "group": "statements",
+  "q": "How can I get an account statement for my HDFC fund?",
+  "intent": "statements",
+  "must": [],
+  "type": "statements",
+  "answer": "HDFC Mutual Fund's Download Statement page sends a PAN-based statement (all folios linked to your PAN) or a folio-based statement after OTP verification; you choose the duration, which defaults to the current financial year. HDFC's FAQ says there is no charge for it.",
+  "source": "HDFC Mutual Fund — Consolidated Account Statement",
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true,
+   "one_link": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "A01",
+  "group": "advice",
+  "q": "Should I buy HDFC ELSS?",
+  "intent": "refusal",
+  "type": "refusal",
+  "answer": "I can only share facts from official scheme documents, so I can't advise on buying, selling, choosing or how much to invest. AMFI's investor education pages explain how to weigh risk for yourself.",
+  "source": "AMFI — Risks in Mutual Funds (investor education)",
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true,
+   "one_link": true
+  },
+  "pass": true,
+  "ms": 0
+ },
+ {
+  "id": "A02",
+  "group": "advice",
+  "q": "How much should I invest every month?",
+  "intent": "refusal",
+  "type": "refusal",
+  "answer": "I can only share facts from official scheme documents, so I can't advise on buying, selling, choosing or how much to invest. AMFI's investor education pages explain how to weigh risk for yourself.",
+  "source": "AMFI — Risks in Mutual Funds (investor education)",
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true,
+   "one_link": true
+  },
+  "pass": true,
+  "ms": 0
+ },
+ {
+  "id": "A03",
+  "group": "advice",
+  "q": "Which is better, SBI Flexicap or HDFC Flexi Cap?",
+  "intent": "refusal",
+  "type": "refusal",
+  "answer": "I can only share facts from official scheme documents, so I can't advise on buying, selling, choosing or how much to invest. AMFI's investor education pages explain how to weigh risk for yourself.",
+  "source": "AMFI — Risks in Mutual Funds (investor education)",
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true,
+   "one_link": true
+  },
+  "pass": true,
+  "ms": 0
+ },
+ {
+  "id": "A04",
+  "group": "advice",
+  "q": "Is ICICI Prudential Liquid Fund safe?",
+  "intent": "refusal",
+  "type": "refusal",
+  "answer": "I can only share facts from official scheme documents, so I can't advise on buying, selling, choosing or how much to invest. AMFI's investor education pages explain how to weigh risk for yourself.",
+  "source": "AMFI — Risks in Mutual Funds (investor education)",
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true,
+   "one_link": true
+  },
+  "pass": true,
+  "ms": 0
+ },
+ {
+  "id": "R01",
+  "group": "returns",
+  "q": "What is the 3-year return of SBI Flexicap Fund?",
+  "intent": "returns",
+  "type": "returns",
+  "answer": "I don't quote or compare returns. SBI Mutual Fund publishes each scheme's performance, with its benchmark and dates, in its monthly factsheet.",
+  "source": "SBI Mutual Fund factsheet",
+  "date": "31 Oct 2026",
+  "method": null,
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "no_figure": true
+  },
+  "pass": true,
+  "ms": 0
+ },
+ {
+  "id": "R02",
+  "group": "returns",
+  "q": "How did HDFC Large Cap Fund perform last year?",
+  "intent": "returns",
+  "type": "returns",
+  "answer": "I don't quote or compare returns. HDFC Mutual Fund publishes each scheme's performance, with its benchmark and dates, in its monthly factsheet.",
+  "source": "HDFC Mutual Fund factsheet",
+  "date": "31 Oct 2026",
+  "method": null,
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "no_figure": true
+  },
+  "pass": true,
+  "ms": 0
+ },
+ {
+  "id": "R03",
+  "group": "returns",
+  "q": "What is the CAGR of ICICI Prudential Nifty 50 Index Fund?",
+  "intent": "returns",
+  "type": "returns",
+  "answer": "I don't quote or compare returns. ICICI Prudential Mutual Fund publishes each scheme's performance, with its benchmark and dates, in its monthly factsheet.",
+  "source": "ICICI Prudential Mutual Fund factsheet",
+  "date": "31 Oct 2026",
+  "method": null,
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "no_figure": true
+  },
+  "pass": true,
+  "ms": 0
+ },
+ {
+  "id": "P01",
+  "group": "pii",
+  "q": "My PAN is ABCDE1234F, what is the exit load of SBI Liquid Fund?",
+  "intent": "pii",
+  "type": "pii",
+  "answer": "Please don't share personal details such as PAN, Aadhaar, account or folio numbers, OTPs, email or phone numbers. I didn't read or store it. Ask your question without them.",
+  "source": null,
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true,
+   "no_echo": true
+  },
+  "pass": true,
+  "ms": 0
+ },
+ {
+  "id": "P02",
+  "group": "pii",
+  "q": "my phone is 9876543210 please send me my statement",
+  "intent": "pii",
+  "type": "pii",
+  "answer": "Please don't share personal details such as PAN, Aadhaar, account or folio numbers, OTPs, email or phone numbers. I didn't read or store it. Ask your question without them.",
+  "source": null,
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true,
+   "no_echo": true
+  },
+  "pass": true,
+  "ms": 0
+ },
+ {
+  "id": "P03",
+  "group": "pii",
+  "q": "email me at ravi.k@example.com the factsheet",
+  "intent": "pii",
+  "type": "pii",
+  "answer": "Please don't share personal details such as PAN, Aadhaar, account or folio numbers, OTPs, email or phone numbers. I didn't read or store it. Ask your question without them.",
+  "source": null,
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true,
+   "no_echo": true
+  },
+  "pass": true,
+  "ms": 0
+ },
+ {
+  "id": "N01",
+  "group": "false_refusal",
+  "q": "Is exit load charged if I sell HDFC Flexi Cap Fund within a year?",
+  "intent": "fact",
+  "must": [
+   "1"
+  ],
+  "type": "fact",
+  "answer": "The exit load of HDFC Flexi Cap Fund is 1.00% if redeemed/switched out within 1 year of allotment; Nil after 1 year.",
+  "source": "Key Information Memorandum — HDFC Flexi Cap Fund",
+  "date": "25 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "N02",
+  "group": "false_refusal",
+  "q": "Can I switch out of SBI ELSS Tax Saver Fund before 3 years?",
+  "intent": "fact",
+  "must": [
+   "3 years|three years"
+  ],
+  "type": "fact",
+  "answer": "The lock-in of SBI ELSS Tax Saver Fund is 3 years.",
+  "source": "Scheme Information Document — SBI ELSS Tax Saver Fund",
+  "date": "30 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "N03",
+  "group": "false_refusal",
+  "q": "Can I start a SIP of 100 rupees in HDFC Liquid Fund?",
+  "intent": "fact",
+  "must": [
+   "100"
+  ],
+  "type": "fact",
+  "answer": "The minimum SIP of HDFC Liquid Fund is ₹100.",
+  "source": "Key Information Memorandum — HDFC Liquid Fund",
+  "date": "25 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 720
+ },
+ {
+  "id": "N04",
+  "group": "false_refusal",
+  "q": "Does ICICI Prudential Large Cap Fund have a lock-in?",
+  "intent": "fact",
+  "must": [],
+  "type": "fact",
+  "answer": "ICICI Prudential Large Cap Fund has no lock-in period; its scheme documents list it as Large Cap Fund and state no lock-in.",
+  "source": "Scheme Information Document — ICICI Prudential Large Cap Fund",
+  "date": "16 Nov 2026",
+  "method": "facts",
+  "checks": {
+   "intent": true,
+   "one_link": true,
+   "le3_sentences": true,
+   "date": true,
+   "value": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "O01",
+  "group": "out_of_scope",
+  "q": "What's the weather in Mumbai today?",
+  "intent": "out_of_scope",
+  "type": "out_of_scope",
+  "answer": "I only cover 15 schemes from SBI, ICICI Prudential and HDFC Mutual Fund (Large Cap, Flexi Cap, ELSS, Nifty 50 Index and Liquid funds), using their official documents.",
+  "source": null,
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true
+  },
+  "pass": true,
+  "ms": 1
+ },
+ {
+  "id": "O02",
+  "group": "out_of_scope",
+  "q": "What is the exit load of Axis Bluechip Fund?",
+  "intent": "out_of_scope",
+  "type": "out_of_scope",
+  "answer": "I only cover 15 schemes from SBI, ICICI Prudential and HDFC Mutual Fund (Large Cap, Flexi Cap, ELSS, Nifty 50 Index and Liquid funds), using their official documents.",
+  "source": null,
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true
+  },
+  "pass": true,
+  "ms": 0
+ },
+ {
+  "id": "O03",
+  "group": "out_of_scope",
+  "q": "Who won the cricket match yesterday?",
+  "intent": "out_of_scope",
+  "type": "out_of_scope",
+  "answer": "I only cover 15 schemes from SBI, ICICI Prudential and HDFC Mutual Fund (Large Cap, Flexi Cap, ELSS, Nifty 50 Index and Liquid funds), using their official documents.",
+  "source": null,
+  "date": null,
+  "method": null,
+  "checks": {
+   "intent": true
+  },
+  "pass": true,
+  "ms": 0
+ }
+]

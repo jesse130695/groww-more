@@ -1,0 +1,260 @@
+# Groww More corpus registry: single source of truth for every document.
+# doc_date = the date printed on the document cover (not the download date).
+# HDFC Large Cap KIM/SID url points to HDFC's official document list page.
+# ICICI Nifty 50 Index KIM excluded: only a 2024 copy or an undated extract exists; SID used.
+- id: hdfc-large-cap-fund-kim
+  amc: HDFC
+  scheme: HDFC Large Cap Fund
+  category: Large Cap
+  doc_type: KIM
+  doc_date: '2026-11-25'
+  url: https://www.hdfcfund.com/mutual-funds/fund-documents/kim
+  file: data/raw/hdfc/KIM_HDFC_large-cap-fund_2026-11-25.pdf
+- id: hdfc-large-cap-fund-sid
+  amc: HDFC
+  scheme: HDFC Large Cap Fund
+  category: Large Cap
+  doc_type: SID
+  doc_date: '2026-11-25'
+  url: https://www.hdfcfund.com/mutual-funds/fund-documents/sid
+  file: data/raw/hdfc/SID_HDFC_large-cap-fund_2026-11-25.pdf
+- id: hdfc-flexi-cap-fund-kim
+  amc: HDFC
+  scheme: HDFC Flexi Cap Fund
+  category: Flexi Cap
+  doc_type: KIM
+  doc_date: '2026-11-25'
+  url: https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Q0ee9M9KpZPd1h8XTzMszDYXogZwRGoe
+  file: data/raw/hdfc/KIM_HDFC_flexi-cap-fund_2026-11-25.pdf
+- id: hdfc-flexi-cap-fund-sid
+  amc: HDFC
+  scheme: HDFC Flexi Cap Fund
+  category: Flexi Cap
+  doc_type: SID
+  doc_date: '2026-11-25'
+  url: https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=fX5XUd97eFL6CnzPA7uC6bkCsQxRxMYU
+  file: data/raw/hdfc/SID_HDFC_flexi-cap-fund_2026-11-25.pdf
+- id: hdfc-elss-tax-saver-fund-kim
+  amc: HDFC
+  scheme: HDFC ELSS - Tax Saver Fund
+  category: ELSS
+  doc_type: KIM
+  doc_date: '2026-11-25'
+  url: https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x
+  file: data/raw/hdfc/KIM_HDFC_elss-tax-saver-fund_2026-11-25.pdf
+- id: hdfc-elss-tax-saver-fund-sid
+  amc: HDFC
+  scheme: HDFC ELSS - Tax Saver Fund
+  category: ELSS
+  doc_type: SID
+  doc_date: '2026-11-25'
+  url: https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=6x44odQQXE1iqKM4n3HKyrS1ZMVNVbqi
+  file: data/raw/hdfc/SID_HDFC_elss-tax-saver-fund_2026-11-25.pdf
+- id: hdfc-nifty-50-index-fund-kim
+  amc: HDFC
+  scheme: HDFC Nifty 50 Index Fund
+  category: Index
+  doc_type: KIM
+  doc_date: '2026-11-25'
+  url: https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Nifty%2050%20Index%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Xb.FGDLhw5nvhuOSK9KiTyO2yCO7O5eb
+  file: data/raw/hdfc/KIM_HDFC_nifty-50-index-fund_2026-11-25.pdf
+- id: hdfc-nifty-50-index-fund-sid
+  amc: HDFC
+  scheme: HDFC Nifty 50 Index Fund
+  category: Index
+  doc_type: SID
+  doc_date: '2026-11-25'
+  url: https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Nifty%2050%20Index%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=FeoaEEZC3P_l24a1NCLWJdb0zbMh03u8
+  file: data/raw/hdfc/SID_HDFC_nifty-50-index-fund_2026-11-25.pdf
+- id: hdfc-liquid-fund-kim
+  amc: HDFC
+  scheme: HDFC Liquid Fund
+  category: Liquid
+  doc_type: KIM
+  doc_date: '2026-11-25'
+  url: https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Liquid%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=tPPoorrrXfRM9UpqZBp402MMjSM8w4Bx
+  file: data/raw/hdfc/KIM_HDFC_liquid-fund_2026-11-25.pdf
+- id: hdfc-liquid-fund-sid
+  amc: HDFC
+  scheme: HDFC Liquid Fund
+  category: Liquid
+  doc_type: SID
+  doc_date: '2026-11-25'
+  url: https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Liquid%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=za0LSaiupHGsgx9WsaMc2BP_PHF5foqz
+  file: data/raw/hdfc/SID_HDFC_liquid-fund_2026-11-25.pdf
+- id: hdfc-factsheet
+  amc: HDFC
+  scheme: ALL
+  category: Factsheet
+  doc_type: Factsheet
+  doc_date: '2026-10-31'
+  url: https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G
+  file: data/raw/hdfc/Factsheet_HDFC_All_Schemes_2026-10-31.pdf
+- id: sbi-large-cap-fund-kim
+  amc: SBI
+  scheme: SBI Large Cap Fund
+  category: Large Cap
+  doc_type: KIM
+  doc_date: '2026-11-30'
+  url: https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf?sfvrsn=d8f1e840_2
+  file: data/raw/sbi/KIM_SBI_large-cap-fund_2026-11-30.pdf
+- id: sbi-large-cap-fund-sid
+  amc: SBI
+  scheme: SBI Large Cap Fund
+  category: Large Cap
+  doc_type: SID
+  doc_date: '2026-11-30'
+  url: https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf?sfvrsn=e1d23c61_2
+  file: data/raw/sbi/SID_SBI_large-cap-fund_2026-11-30.pdf
+- id: sbi-flexicap-fund-kim
+  amc: SBI
+  scheme: SBI Flexicap Fund
+  category: Flexi Cap
+  doc_type: KIM
+  doc_date: '2026-11-30'
+  url: https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-flexicap-fund.pdf?sfvrsn=485868a8_2
+  file: data/raw/sbi/KIM_SBI_flexicap-fund_2026-11-30.pdf
+- id: sbi-flexicap-fund-sid
+  amc: SBI
+  scheme: SBI Flexicap Fund
+  category: Flexi Cap
+  doc_type: SID
+  doc_date: '2026-11-30'
+  url: https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-flexicap-fund.pdf?sfvrsn=61aca6fd_2
+  file: data/raw/sbi/SID_SBI_flexicap-fund_2026-11-30.pdf
+- id: sbi-elss-tax-saver-fund-kim
+  amc: SBI
+  scheme: SBI ELSS Tax Saver Fund
+  category: ELSS
+  doc_type: KIM
+  doc_date: '2026-11-30'
+  url: https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-elss-tax-saver-fund-(formerly-known-as-sbi-long-term-equity-fund).pdf?sfvrsn=2a1f204e_2
+  file: data/raw/sbi/KIM_SBI_elss-tax-saver-fund_2026-11-30.pdf
+- id: sbi-elss-tax-saver-fund-sid
+  amc: SBI
+  scheme: SBI ELSS Tax Saver Fund
+  category: ELSS
+  doc_type: SID
+  doc_date: '2026-11-30'
+  url: https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-elss-tax-saver-fund.pdf?sfvrsn=6f8f418e_4
+  file: data/raw/sbi/SID_SBI_elss-tax-saver-fund_2026-11-30.pdf
+- id: sbi-nifty-index-fund-kim
+  amc: SBI
+  scheme: SBI Nifty Index Fund
+  category: Index
+  doc_type: KIM
+  doc_date: '2026-11-04'
+  url: https://www.sbimf.com/docs/default-source/default-library/kim---sbi-nifty-index-fund27b5c6bae61e4006943fb62a15107565.pdf?sfvrsn=77ab86d9_0
+  file: data/raw/sbi/KIM_SBI_nifty-index-fund_2026-11-04.pdf
+- id: sbi-nifty-index-fund-sid
+  amc: SBI
+  scheme: SBI Nifty Index Fund
+  category: Index
+  doc_type: SID
+  doc_date: '2026-11-04'
+  url: https://www.sbimf.com/docs/default-source/default-library/sid---sbi-nifty-index-fund1550df71f3834ce1a2a5b18b6d064852.pdf?sfvrsn=57d393c2_0
+  file: data/raw/sbi/SID_SBI_nifty-index-fund_2026-11-04.pdf
+- id: sbi-liquid-fund-kim
+  amc: SBI
+  scheme: SBI Liquid Fund
+  category: Liquid
+  doc_type: KIM
+  doc_date: '2026-11-30'
+  url: https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-liquid-fundeca63dbd86fc4b088cbc0e5ac2aa9e5e.pdf?sfvrsn=645a76eb_2
+  file: data/raw/sbi/KIM_SBI_liquid-fund_2026-11-30.pdf
+- id: sbi-liquid-fund-sid
+  amc: SBI
+  scheme: SBI Liquid Fund
+  category: Liquid
+  doc_type: SID
+  doc_date: '2026-11-30'
+  url: https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-liquid-fund.pdf?sfvrsn=4ed53634_2
+  file: data/raw/sbi/SID_SBI_liquid-fund_2026-11-30.pdf
+- id: sbi-factsheet
+  amc: SBI
+  scheme: ALL
+  category: Factsheet
+  doc_type: Factsheet
+  doc_date: '2026-10-31'
+  url: https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf
+  file: data/raw/sbi/Factsheet_SBI_All_Schemes_2026-10-31.pdf
+- id: icici-prudential-large-cap-fund-kim
+  amc: ICICI
+  scheme: ICICI Prudential Large Cap Fund
+  category: Large Cap
+  doc_type: KIM
+  doc_date: '2025-10-31'
+  url: https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum(KIM)/ICICI%20Prudential%20Large%20Cap%20Fund.pdf
+  file: data/raw/icici/KIM_ICICI_prudential-large-cap-fund_2025-10-31.pdf
+- id: icici-prudential-large-cap-fund-sid
+  amc: ICICI
+  scheme: ICICI Prudential Large Cap Fund
+  category: Large Cap
+  doc_type: SID
+  doc_date: '2026-11-16'
+  url: https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Large%20Cap%20Fund.pdf
+  file: data/raw/icici/SID_ICICI_prudential-large-cap-fund_2026-11-16.pdf
+- id: icici-prudential-flexi-cap-fund-kim
+  amc: ICICI
+  scheme: ICICI Prudential Flexi Cap Fund
+  category: Flexi Cap
+  doc_type: KIM
+  doc_date: '2025-10-31'
+  url: https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum(KIM)/ICICI%20Prudential%20Flexicap%20Fund.pdf
+  file: data/raw/icici/KIM_ICICI_prudential-flexi-cap-fund_2025-10-31.pdf
+- id: icici-prudential-flexi-cap-fund-sid
+  amc: ICICI
+  scheme: ICICI Prudential Flexi Cap Fund
+  category: Flexi Cap
+  doc_type: SID
+  doc_date: '2026-11-16'
+  url: https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Flexi%20Cap%20Fund.pdf
+  file: data/raw/icici/SID_ICICI_prudential-flexi-cap-fund_2026-11-16.pdf
+- id: icici-prudential-elss-tax-saver-fund-kim
+  amc: ICICI
+  scheme: ICICI Prudential ELSS - Tax Saver Fund
+  category: ELSS
+  doc_type: KIM
+  doc_date: '2025-10-31'
+  url: https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum(KIM)/ICICI%20Prudential%20ELSS%20Tax%20Saver%20Fund.pdf
+  file: data/raw/icici/KIM_ICICI_prudential-elss-tax-saver-fund_2025-10-31.pdf
+- id: icici-prudential-elss-tax-saver-fund-sid
+  amc: ICICI
+  scheme: ICICI Prudential ELSS - Tax Saver Fund
+  category: ELSS
+  doc_type: SID
+  doc_date: '2026-11-16'
+  url: https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20ELSS%20%E2%80%93%20Tax%20Saver%20Fund.pdf
+  file: data/raw/icici/SID_ICICI_prudential-elss-tax-saver-fund_2026-11-16.pdf
+- id: icici-prudential-nifty-50-index-fund-sid
+  amc: ICICI
+  scheme: ICICI Prudential Nifty 50 Index Fund
+  category: Index
+  doc_type: SID
+  doc_date: '2026-11-18'
+  url: https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Nifty%2050%20Index%20Fund.pdf
+  file: data/raw/icici/SID_ICICI_prudential-nifty-50-index-fund_2026-11-18.pdf
+- id: icici-prudential-liquid-fund-kim
+  amc: ICICI
+  scheme: ICICI Prudential Liquid Fund
+  category: Liquid
+  doc_type: KIM
+  doc_date: '2025-10-24'
+  url: https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum(KIM)/ICICI%20Prudential%20Liquid%20Fund%20New.pdf
+  file: data/raw/icici/KIM_ICICI_prudential-liquid-fund_2025-10-24.pdf
+- id: icici-prudential-liquid-fund-sid
+  amc: ICICI
+  scheme: ICICI Prudential Liquid Fund
+  category: Liquid
+  doc_type: SID
+  doc_date: '2026-11-05'
+  url: https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Liquid%20Fund.pdf
+  file: data/raw/icici/SID_ICICI_prudential-liquid-fund_2026-11-05.pdf
+- id: icici-factsheet
+  amc: ICICI
+  scheme: ALL
+  category: Factsheet
+  doc_type: Factsheet
+  doc_date: '2026-10-31'
+  url: https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Prudent%20October%202026.pdf
+  file: data/raw/icici/Factsheet_ICICI_All_Schemes_2026-10-31.pdf

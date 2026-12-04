@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groww More · Mutual fund facts</title>
+<meta name="description" content="Facts-only mutual fund FAQ assistant. No investment advice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Groww More</h1>
+    <span class="tag">Facts-only. No investment advice.</span>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="ask" aria-selected="true">Ask</button>
+    <button role="tab" data-tab="compare">Compare</button>
+    <button role="tab" data-tab="statements">Statements</button>
+    <button class="ghost" id="open-sources">Sources</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ASK -->
+  <section id="tab-ask" class="tab active">
+    <p class="welcome">Ask factual questions about 15 mutual fund schemes from SBI, ICICI Prudential and HDFC. Every answer comes from an official document, with its link and date.</p>
+
+    <div class="crumbs" id="crumbs"></div>
+
+    <div id="amc-grid" class="grid amcs"></div>
+    <div id="scheme-grid" class="grid schemes hidden"></div>
+    <div id="fact-card" class="card fact hidden"></div>
+
+    <div class="examples" id="examples-wrap">
+      <span class="label">Try asking</span>
+      <div class="chips" id="examples"></div>
+    </div>
+
+    <div id="thread" class="thread" aria-live="polite"></div>
+
+    <form id="ask-form" class="ask" autocomplete="off">
+      <div class="input-wrap">
+        <input id="q" maxlength="500" placeholder="Ask about exit load, SIP minimum, lock-in, riskometer…" aria-label="Your question">
+        <ul id="typeahead" class="typeahead hidden" role="listbox"></ul>
+      </div>
+      <button type="submit" class="primary">Ask</button>
+    </form>
+    <p class="hint">Don't type your PAN, Aadhaar, account number, phone or email. We never need them.</p>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="tab-compare" class="tab">
+    <h2>Compare two schemes</h2>
+    <p class="muted">Side-by-side facts from official documents. No returns, no rankings, no "better".</p>
+    <div class="compare-ctrl">
+      <select id="cmp-a" aria-label="First scheme"></select>
+      <span class="vs">vs</span>
+      <select id="cmp-b" aria-label="Second scheme"></select>
+      <label class="toggle"><input type="checkbox" id="cmp-diff"> Show differences only</label>
+    </div>
+    <div id="cmp-out"></div>
+  </section>
+
+  <!-- STATEMENTS -->
+  <section id="tab-statements" class="tab">
+    <h2>Statements</h2>
+    <p class="muted" id="st-note"></p>
+    <div id="st-out" class="grid statements"></div>
+  </section>
+</main>
+
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>Sources</h2>
+    <button class="ghost" id="close-sources" aria-label="Close">✕</button>
+  </div>
+  <p class="muted">Every document the assistant reads, with its own date.</p>
+  <div id="sources"></div>
+</aside>
+<div id="scrim" class="scrim"></div>
+
+<footer>
+  <p><strong>Facts-only. No investment advice.</strong> Mutual fund investments are subject to market risks; read all scheme-related documents carefully. Answers are taken from official AMC (<em>Asset Management Company: the fund house</em>) documents and may not reflect later changes.</p>
+  <p id="independence"></p>
+</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

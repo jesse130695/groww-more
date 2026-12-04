@@ -1,0 +1,11 @@
+{"note":"Each answer only restates its cited sentence (checked 5 Dec 2026).",
+ "items":[
+ {"id":"index_fund","patterns":["what is an index fund","what is index fund","what are index funds","meaning of index fund","index fund mean"],
+  "answer":"An index fund is a passively managed scheme that replicates (tracks) a market index. For example, HDFC Nifty 50 Index Fund's SID describes it as an open-ended scheme replicating/tracking the Nifty 50 Index (TRI), aiming for returns commensurate with that index, subject to tracking errors.",
+  "source_title":"Scheme Information Document — HDFC Nifty 50 Index Fund","source_url":"https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Nifty%2050%20Index%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=FeoaEEZC3P_l24a1NCLWJdb0zbMh03u8","date":"2026-11-25",
+  "quote":"Category of the Scheme Index Fund. Scheme Type An open ended scheme replicating/tracking Nifty 50 Index (TRI)."},
+ {"id":"liquid_fund","patterns":["what is a liquid fund","what is liquid fund","what are liquid funds","meaning of liquid fund","liquid fund mean"],
+  "answer":"A liquid fund is an open-ended debt scheme that invests in debt and money market instruments with a residual maturity of up to 91 days only. This is how HDFC Liquid Fund's KIM describes its asset allocation.",
+  "source_title":"Key Information Memorandum — HDFC Liquid Fund","source_url":"https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Liquid%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=tPPoorrrXfRM9UpqZBp402MMjSM8w4Bx","date":"2026-11-25",
+  "quote":"An Open-ended Liquid Scheme ... Investment in Debt and Money Market instruments with residual maturity upto 91 days only."}
+ ]}

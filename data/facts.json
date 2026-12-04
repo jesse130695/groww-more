@@ -1,0 +1,2409 @@
+{
+ "generated": "2026-12-05",
+ "note": "Every value is traceable to an official document page; null = not stated in our documents (UI links the factsheet).",
+ "rows": [
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "category",
+   "label": "Category",
+   "value": "Equity Linked Savings Scheme",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=6x44odQQXE1iqKM4n3HKyrS1ZMVNVbqi",
+   "pages": [
+    4
+   ],
+   "quote": "Equity Linked Savings Scheme",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "Nifty 500 Index (TRI)",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x",
+   "pages": [
+    1
+   ],
+   "quote": "Nifty 500 Index (TRI) (as per AMFI Tier I Benchmark)",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x",
+   "pages": [
+    1
+   ],
+   "quote": "Risk The risk of the scheme is very high The risk",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": "1.08% p.a.",
+   "plan": "Direct",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x",
+   "pages": [
+    16,
+    17
+   ],
+   "quote": "Direct Plan: 1.08% p.a.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "Nil",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x",
+   "pages": [
+    16,
+    17
+   ],
+   "quote": "Exit Load: Nil",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "₹500",
+   "plan": "All",
+   "source_type": "Scheme page",
+   "doc_date": "2026-12-04",
+   "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver/direct",
+   "pages": [],
+   "quote": "Minimum SIP: ₹500",
+   "method": "Official AMC scheme page (read 4 Dec 2026)",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹500",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x",
+   "pages": [
+    13
+   ],
+   "quote": "₹500/- and in multiples of ₹500",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "3 years from the date of allotment",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x",
+   "pages": [
+    5
+   ],
+   "quote": "Units of the Scheme cannot be assigned/transferred/pledged/redeemed/switched out until completion of three years from the date of allotment of the respective Units.",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "aum",
+   "label": "AUM",
+   "value": "₹15,108.43 Cr as on 31 Oct 2026",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+   "pages": [
+    69
+   ],
+   "quote": "the expenses of the Direct Plan under the Scheme will be lower to the extent of the As on October 31, 2026 ₹15,108.43Cr.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "category",
+   "label": "Category",
+   "value": "Flexi Cap Fund",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Q0ee9M9KpZPd1h8XTzMszDYXogZwRGoe",
+   "pages": [
+    2
+   ],
+   "quote": "Flexi Cap Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "NIFTY 500 Index (TRI)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=fX5XUd97eFL6CnzPA7uC6bkCsQxRxMYU",
+   "pages": [
+    14
+   ],
+   "quote": "NIFTY 500 Index (TRI)",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Q0ee9M9KpZPd1h8XTzMszDYXogZwRGoe",
+   "pages": [
+    1
+   ],
+   "quote": "Risk The risk of the scheme is very high *Inv",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": "0.70% p.a.",
+   "plan": "Direct",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Q0ee9M9KpZPd1h8XTzMszDYXogZwRGoe",
+   "pages": [
+    17,
+    18
+   ],
+   "quote": "Direct Plan: 0.70% p.a.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "1.00% if redeemed/switched out within 1 year of allotment; Nil after 1 year",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Q0ee9M9KpZPd1h8XTzMszDYXogZwRGoe",
+   "pages": [
+    17
+   ],
+   "quote": "an Exit Load of 1.00% is payable if Units are redeemed/ switched-out within 1 year from the date of allotment. - No Exit Load is payable if Units are redeemed / switched-out after 1",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "₹100/- and any amount thereafter",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Q0ee9M9KpZPd1h8XTzMszDYXogZwRGoe",
+   "pages": [
+    14
+   ],
+   "quote": "₹100/- and any amount thereafter",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹100/- and any amount thereafter",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Q0ee9M9KpZPd1h8XTzMszDYXogZwRGoe",
+   "pages": [
+    14
+   ],
+   "quote": "₹100/- and any amount thereafter",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "aum",
+   "label": "AUM",
+   "value": "₹110,441.27 Cr",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+   "pages": [
+    7
+   ],
+   "quote": "As NIFTY 50 As on October 31, 2026 ₹110,441.27Cr.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Large Cap Fund",
+   "category": "Large Cap",
+   "field": "category",
+   "label": "Category",
+   "value": "Large Cap Fund",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-25",
+   "url": "https://www.hdfcfund.com/mutual-funds/fund-documents/sid",
+   "pages": [
+    4
+   ],
+   "quote": "II. Ca tegory of the Scheme Large Cap Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Large Cap Fund",
+   "category": "Large Cap",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "NIFTY 100 Total Returns Index (TRI)",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://www.hdfcfund.com/mutual-funds/fund-documents/kim",
+   "pages": [
+    1
+   ],
+   "quote": "NIFTY 100 Total Returns Index (TRI) (as per AMFI Tier I Benchmark)",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Large Cap Fund",
+   "category": "Large Cap",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-25",
+   "url": "https://www.hdfcfund.com/mutual-funds/fund-documents/sid",
+   "pages": [
+    1
+   ],
+   "quote": "Risk The risk of the scheme is very high The risk",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Large Cap Fund",
+   "category": "Large Cap",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": "0.99% (as on 31 Oct 2026)",
+   "plan": "Direct",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+   "pages": [
+    11
+   ],
+   "quote": "Direct: 0.99%",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Large Cap Fund",
+   "category": "Large Cap",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "1.00% if units are redeemed or switched out within 1 year from the date of allotment; No exit load after 1 year. Same applies to systematic transactions (SIP, STP etc.) at the rate prevailing on registration.",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-25",
+   "url": "https://www.hdfcfund.com/mutual-funds/fund-documents/sid",
+   "pages": [
+    5
+   ],
+   "quote": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed/ switched-out within 1 year from the date of allotment. - No Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Large Cap Fund",
+   "category": "Large Cap",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "₹100",
+   "plan": "All",
+   "source_type": "Scheme page",
+   "doc_date": "2026-12-04",
+   "url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+   "pages": [],
+   "quote": "Min SIP ₹100",
+   "method": "Official AMC scheme page (read 4 Dec 2026)",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Large Cap Fund",
+   "category": "Large Cap",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹100",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://www.hdfcfund.com/mutual-funds/fund-documents/kim",
+   "pages": [
+    14
+   ],
+   "quote": "₹100/- and any amount thereafter",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Large Cap Fund",
+   "category": "Large Cap",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Large Cap Fund",
+   "category": "Large Cap",
+   "field": "aum",
+   "label": "AUM",
+   "value": "₹37,466.30 Cr as on October 31, 2026",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+   "pages": [
+    11
+   ],
+   "quote": "Assets Under Management € As on October 31, 2026 Average for Month of October, 2026 | ₹37,466.30Cr.",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Liquid Fund",
+   "category": "Liquid",
+   "field": "category",
+   "label": "Category",
+   "value": "Liquid Fund",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Liquid%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=za0LSaiupHGsgx9WsaMc2BP_PHF5foqz",
+   "pages": [
+    4
+   ],
+   "quote": "Liquid Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Liquid Fund",
+   "category": "Liquid",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "CRISIL Liquid Debt A-I Index",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Liquid%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=za0LSaiupHGsgx9WsaMc2BP_PHF5foqz",
+   "pages": [
+    4
+   ],
+   "quote": "CRISIL Liquid Debt A-I Index",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Liquid Fund",
+   "category": "Liquid",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Low To Moderate",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Liquid%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=tPPoorrrXfRM9UpqZBp402MMjSM8w4Bx",
+   "pages": [
+    1
+   ],
+   "quote": "Risk The risk of the scheme is low to moderate The risk",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Liquid Fund",
+   "category": "Liquid",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": "0.20%",
+   "plan": "Direct",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+   "pages": [
+    81
+   ],
+   "quote": "Direct: 0.20%",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Liquid Fund",
+   "category": "Liquid",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "Day 1 0.0070%, Day 2 0.0065%, Day 3 0.0060%, Day 4 0.0055%, Day 5 0.0050%, Day 6 0.0045%, Day 7 onwards Nil",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Liquid%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=tPPoorrrXfRM9UpqZBp402MMjSM8w4Bx",
+   "pages": [
+    20
+   ],
+   "quote": "Exit-load table rows: Day 1 0.0070% | Day 2 0.0065% | Day 3 0.0060% | Day 4 0.0055% | Day 5 0.0050% | Day 6 0.0045% | Day 7 onwards Nil",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Liquid Fund",
+   "category": "Liquid",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "₹100",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Liquid%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=tPPoorrrXfRM9UpqZBp402MMjSM8w4Bx",
+   "pages": [
+    15,
+    16
+   ],
+   "quote": "Growth Option: ₹100/- and any amount thereafter.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Liquid Fund",
+   "category": "Liquid",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹100",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Liquid%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=tPPoorrrXfRM9UpqZBp402MMjSM8w4Bx",
+   "pages": [
+    15,
+    16
+   ],
+   "quote": "Growth Option: ₹100/- and any amount thereafter.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Liquid Fund",
+   "category": "Liquid",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Liquid Fund",
+   "category": "Liquid",
+   "field": "aum",
+   "label": "AUM",
+   "value": "₹71,083.12Cr as on October 31, 2026",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G",
+   "pages": [
+    81
+   ],
+   "quote": "Assets Under Management € As on October 31, 2026 ₹71,083.12Cr.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "category",
+   "label": "Category",
+   "value": "Index Fund",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Nifty%2050%20Index%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=FeoaEEZC3P_l24a1NCLWJdb0zbMh03u8",
+   "pages": [
+    4
+   ],
+   "quote": "Category of the Scheme ; Index Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "Nifty 50 Index (TRI)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/SID/2026-11/SID_HDFC%20Nifty%2050%20Index%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=FeoaEEZC3P_l24a1NCLWJdb0zbMh03u8",
+   "pages": [
+    4
+   ],
+   "quote": "Benchmark (Total Return Index) ; Nifty 50 Index (TRI).",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Nifty%2050%20Index%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Xb.FGDLhw5nvhuOSK9KiTyO2yCO7O5eb",
+   "pages": [
+    1
+   ],
+   "quote": "TRI). The risk of the scheme is very high The risk",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": "0.20% p.a. (Direct Plan)",
+   "plan": "Direct",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Nifty%2050%20Index%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Xb.FGDLhw5nvhuOSK9KiTyO2yCO7O5eb",
+   "pages": [
+    16,
+    17
+   ],
+   "quote": "Direct Plan: 0.20% p.a.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "0.25% if units are redeemed/switched-out within 3 days from the date of allotment; No exit load after 3 days; No exit load on switching between plans/options, bonus units, reinvested income, or target scheme units; applicable exit load on systematic transactions as per registration date.",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Nifty%2050%20Index%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Xb.FGDLhw5nvhuOSK9KiTyO2yCO7O5eb",
+   "pages": [
+    16,
+    17
+   ],
+   "quote": "In respect of each purchase / switch-in of Units, an Exit Load of 0.25% is payable if Units are redeemed/switched-out within 3 days from the date of allotment. − No Exit Load is payable if Units are redeemed / switched-out after 3 days from the date of allotment.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "₹100",
+   "plan": "All",
+   "source_type": "Scheme page",
+   "doc_date": "2026-12-04",
+   "url": "https://www.hdfcfund.com/product-solutions/overview/hdfc-nifty-50-index-fund/direct",
+   "pages": [],
+   "quote": "Minimum SIP is ₹100",
+   "method": "Official AMC scheme page (read 4 Dec 2026)",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹100/- and any amount thereafter.",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-25",
+   "url": "https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Nifty%2050%20Index%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Xb.FGDLhw5nvhuOSK9KiTyO2yCO7O5eb",
+   "pages": [
+    14
+   ],
+   "quote": "₹100/- and any amount thereafter.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "HDFC",
+   "scheme": "HDFC Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "aum",
+   "label": "AUM",
+   "value": null,
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not found in the documents",
+   "fallback_url": "https://files.hdfcfund.com/s3fs-public/2026-11/HDFC%20MF%20Factsheet%20-%2031st%20Oct%202026.pdf?VersionId=pGNpRf2MGweRjpP8Yizj2OYxoe9liE9G"
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "category",
+   "label": "Category",
+   "value": "Equity Linked Saving Scheme (ELSS)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20ELSS%20%E2%80%93%20Tax%20Saver%20Fund.pdf",
+   "pages": [
+    3
+   ],
+   "quote": "II. Category of the Equity - Equity Linked Saving Scheme (ELSS)",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "Nifty 500 TRI",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20ELSS%20%E2%80%93%20Tax%20Saver%20Fund.pdf",
+   "pages": [
+    3
+   ],
+   "quote": "Benchmark (Total Return Index) ; AMFI Tier I Benchmark - Nifty 500 TRI",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20ELSS%20%E2%80%93%20Tax%20Saver%20Fund.pdf",
+   "pages": [
+    1
+   ],
+   "quote": "meter The risk of the scheme Is very high The tsk",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": "0.96% p.a.",
+   "plan": "Direct",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Prudent%20October%202026.pdf",
+   "pages": [
+    22
+   ],
+   "quote": "Direct : 0.96% p. a.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "Nil",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20ELSS%20%E2%80%93%20Tax%20Saver%20Fund.pdf",
+   "pages": [
+    5
+   ],
+   "quote": "EXIT LOAD: NIL",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "₹500 (plus in multiple of ₹500)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20ELSS%20%E2%80%93%20Tax%20Saver%20Fund.pdf",
+   "pages": [
+    7,
+    8
+   ],
+   "quote": "Daily, Weekly, Fortnightly and Monthly SIP$ : ₹500/- (plus in multiple of ₹500/-)",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹500 (and above in multiples of ₹500)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20ELSS%20%E2%80%93%20Tax%20Saver%20Fund.pdf",
+   "pages": [
+    50
+   ],
+   "quote": "Fresh Purchase - ₹500/-and above in multiple of ₹500/-",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "3 years",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20ELSS%20%E2%80%93%20Tax%20Saver%20Fund.pdf",
+   "pages": [
+    8
+   ],
+   "quote": "Lock-in period of 3 years",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential ELSS - Tax Saver Fund",
+   "category": "ELSS",
+   "field": "aum",
+   "label": "AUM",
+   "value": "₹13,240.76 Cr as on 31 Oct 2026",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Prudent%20October%202026.pdf",
+   "pages": [
+    22
+   ],
+   "quote": "Closing AUM as on 31-Oct-26 : ₹13,240.76 crores",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "category",
+   "label": "Category",
+   "value": "Equity Scheme - Flexi cap",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Flexi%20Cap%20Fund.pdf",
+   "pages": [
+    3
+   ],
+   "quote": "Equity Scheme - Flexi cap",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "BSE 500 TRI",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Flexi%20Cap%20Fund.pdf",
+   "pages": [
+    16,
+    17
+   ],
+   "quote": "The Benchmark for the scheme would be BSE 500 TRI.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Flexi%20Cap%20Fund.pdf",
+   "pages": [
+    1
+   ],
+   "quote": "tocks The risk of the scheme Is very high *Inves",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": "0.65% p. a.",
+   "plan": "Direct",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Prudent%20October%202026.pdf",
+   "pages": [
+    15
+   ],
+   "quote": "Direct : 0.65% p. a.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "1% of the applicable NAV - If the amount sought to be redeemed or switched out is invested for a period of up to one month from the date of allotment - NIL",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Flexi%20Cap%20Fund.pdf",
+   "pages": [
+    5
+   ],
+   "quote": "1% of the applicable NAV - If the amount sought to be redeemed or switched out is invested for a period of up to one month from the date of allotment - NIL",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "Monthly: ₹100 (min. 6 instalments)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Flexi%20Cap%20Fund.pdf",
+   "pages": [
+    8
+   ],
+   "quote": "Daily, Weekly, Fortnightly, Monthly SIP$: ₹100/- (plus in multiple of Re. 1/-) Minimum installments: 6",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹500",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Flexi%20Cap%20Fund.pdf",
+   "pages": [
+    61
+   ],
+   "quote": "Fresh Purchase - ₹500/-and above",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Flexi Cap Fund",
+   "category": "Flexi Cap",
+   "field": "aum",
+   "label": "AUM",
+   "value": "₹25,381.96 Cr as on 31 Oct 2026",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Prudent%20October%202026.pdf",
+   "pages": [
+    15
+   ],
+   "quote": "Closing AUM as on 31-Oct-26 : ₹25,381.96 crores",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Large Cap Fund",
+   "category": "Large Cap",
+   "field": "category",
+   "label": "Category",
+   "value": "Large Cap Fund",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Large%20Cap%20Fund.pdf",
+   "pages": [
+    3
+   ],
+   "quote": "II. Category of the Equity - Large Cap Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Large Cap Fund",
+   "category": "Large Cap",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "AMFI Tier I benchmark - NIFTY 100 TRI",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Large%20Cap%20Fund.pdf",
+   "pages": [
+    3
+   ],
+   "quote": "VII. | Benchmark (Total Return Index) ; AMFI Tier I benchmark -NIFTY 100 TRI",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Large Cap Fund",
+   "category": "Large Cap",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Large%20Cap%20Fund.pdf",
+   "pages": [
+    1
+   ],
+   "quote": "ocks. The risk of the scheme Is very high The risk",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Large Cap Fund",
+   "category": "Large Cap",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": "0.72% p. a. (Direct Plan)",
+   "plan": "Direct",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Prudent%20October%202026.pdf",
+   "pages": [
+    14
+   ],
+   "quote": "Direct : 0.72% p. a.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Large Cap Fund",
+   "category": "Large Cap",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "1% of NAV if redeemed/switched out within 1 month of allotment; Nil after 1 month",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Large%20Cap%20Fund.pdf",
+   "pages": [
+    5
+   ],
+   "quote": "Exit Load: - 1% of the applicable NAV - If the amount sought to be redeemed or switched out is invested for a period of up to one month from the date of allotment",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Large Cap Fund",
+   "category": "Large Cap",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "Monthly: ₹100 (plus in multiples of ₹1)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Large%20Cap%20Fund.pdf",
+   "pages": [
+    7,
+    8
+   ],
+   "quote": "Weekly, Fortnightly and Monthly SIP$: ₹100/- (plus in multiple of Re. 1/-) Minimum instalments: 6",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Large Cap Fund",
+   "category": "Large Cap",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹100 (and above in multiples of ₹1)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-16",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Large%20Cap%20Fund.pdf",
+   "pages": [
+    61
+   ],
+   "quote": "Minimum amount for purchase /Switches: Fund transfer - ₹100/-and above in multiple of Re. 1/-",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Large Cap Fund",
+   "category": "Large Cap",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Large Cap Fund",
+   "category": "Large Cap",
+   "field": "aum",
+   "label": "AUM",
+   "value": "₹76,895.25 crores",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Prudent%20October%202026.pdf",
+   "pages": [
+    14
+   ],
+   "quote": "Closing AUM as on 31-Oct-26 : ₹76,895.25 crores",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Liquid Fund",
+   "category": "Liquid",
+   "field": "category",
+   "label": "Category",
+   "value": "Debt - Liquid Fund",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-05",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Liquid%20Fund.pdf",
+   "pages": [
+    4
+   ],
+   "quote": "Debt - Liquid Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Liquid Fund",
+   "category": "Liquid",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "CRISIL Liquid Debt A-I Index",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-05",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Liquid%20Fund.pdf",
+   "pages": [
+    4
+   ],
+   "quote": "CRISIL Liquid Debt A-I Index",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Liquid Fund",
+   "category": "Liquid",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Low To Moderate",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2025-10-24",
+   "url": "https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum(KIM)/ICICI%20Prudential%20Liquid%20Fund%20New.pdf",
+   "pages": [
+    1
+   ],
+   "quote": "hem. ‘The risk of the scheme is low to moderate Benc",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Liquid Fund",
+   "category": "Liquid",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": null,
+   "plan": "Direct",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not found in the documents",
+   "fallback_url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Prudent%20October%202026.pdf"
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Liquid Fund",
+   "category": "Liquid",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "Day 1 0.0070%, Day 2 0.0065%, Day 3 0.0060%, Day 4 0.0055%, Day 5 0.0050%, Day 6 0.0045%, Day 7 onwards 0.0000%",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2025-10-24",
+   "url": "https://www.icicipruamc.com/blob/downloads/Key%20Information%20Memorandum(KIM)/ICICI%20Prudential%20Liquid%20Fund%20New.pdf",
+   "pages": [
+    4
+   ],
+   "quote": "Day 1 0.0070% Day 2 0.0065% Day 3 0.0060% Day 4 0.0055% Day 5 0.0050% Day 6 0.0045% Day 7 onwards 0.0000%",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Liquid Fund",
+   "category": "Liquid",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "₹99/- (plus in multiple of Re. 1/-) Daily, Weekly, Fortnightly and Monthly",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-05",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Liquid%20Fund.pdf",
+   "pages": [
+    8,
+    9
+   ],
+   "quote": "Daily, Weekly, Fortnightly and Monthly SIP$: ₹99/- (plus in multiple of Re. 1/-)",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Liquid Fund",
+   "category": "Liquid",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹99/- and above",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-05",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Liquid%20Fund.pdf",
+   "pages": [
+    59
+   ],
+   "quote": "Fresh Purchase - ₹99/-and above",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Liquid Fund",
+   "category": "Liquid",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Liquid Fund",
+   "category": "Liquid",
+   "field": "aum",
+   "label": "AUM",
+   "value": "₹57,671.25 Cr as on 31 Oct 2026",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Prudent%20October%202026.pdf",
+   "pages": [
+    83
+   ],
+   "quote": "Closing AUM as on 31-Oct-26 : ₹57,671.25 crores",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "category",
+   "label": "Category",
+   "value": "Index Fund",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-18",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Nifty%2050%20Index%20Fund.pdf",
+   "pages": [
+    4
+   ],
+   "quote": "Other Scheme - Index Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "Nifty 50 TRI",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-18",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Nifty%2050%20Index%20Fund.pdf",
+   "pages": [
+    16
+   ],
+   "quote": "The benchmark of the Scheme is Nifty 50 TRI.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-18",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Nifty%2050%20Index%20Fund.pdf",
+   "pages": [
+    1
+   ],
+   "quote": "high The risk of the scheme is very high Investors shou",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": null,
+   "plan": "Direct",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not found in the documents",
+   "fallback_url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Prudent%20October%202026.pdf"
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "Nil",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-18",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Nifty%2050%20Index%20Fund.pdf",
+   "pages": [
+    31
+   ],
+   "quote": "Exit Load\nNil",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "Monthly: ₹100 (min. 6 instalments)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-18",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Nifty%2050%20Index%20Fund.pdf",
+   "pages": [
+    9
+   ],
+   "quote": "Daily, Weekly, Fortnightly and Monthly SIP$: ₹100/- (plus in multiple of Re. 1/-) Minimum installments: 6",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹100/- and above in multiple of Re. 1/-",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-18",
+   "url": "https://www.icicipruamc.com/blob/downloads/Scheme%20Information%20Document(SID)/ICICI%20Prudential%20Nifty%2050%20Index%20Fund.pdf",
+   "pages": [
+    58
+   ],
+   "quote": "Minimum amount for purchase/redemp tion/switches | Minimum amount for purchase /Switches: Fresh purchase - ₹100/-and above in multiple of Re. 1/-. Switch in's - ₹100/- and above and any amount thereafter.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "ICICI",
+   "scheme": "ICICI Prudential Nifty 50 Index Fund",
+   "category": "Index",
+   "field": "aum",
+   "label": "AUM",
+   "value": null,
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not found in the documents",
+   "fallback_url": "https://www.icicipruamc.com/blob/downloads/Files/Historic%20Factsheets/2026-2027/Prudent%20October%202026.pdf"
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI ELSS Tax Saver Fund",
+   "category": "ELSS",
+   "field": "category",
+   "label": "Category",
+   "value": "ELSS",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-elss-tax-saver-fund.pdf?sfvrsn=6f8f418e_4",
+   "pages": [
+    3
+   ],
+   "quote": "Category of the Scheme ; Equity Schemes - ELSS Tax Saver Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI ELSS Tax Saver Fund",
+   "category": "ELSS",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "BSE 500 TRI Index",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-elss-tax-saver-fund.pdf?sfvrsn=6f8f418e_4",
+   "pages": [
+    10
+   ],
+   "quote": "The First Tier benchmark of the Scheme is BSE 500 TRI Index",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI ELSS Tax Saver Fund",
+   "category": "ELSS",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-elss-tax-saver-fund.pdf?sfvrsn=6f8f418e_4",
+   "pages": [
+    1
+   ],
+   "quote": "n 10% The risk of the scheme is Very High The risk",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI ELSS Tax Saver Fund",
+   "category": "ELSS",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": null,
+   "plan": "Direct",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not found in the documents",
+   "fallback_url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf"
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI ELSS Tax Saver Fund",
+   "category": "ELSS",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "Nil",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-elss-tax-saver-fund.pdf?sfvrsn=6f8f418e_4",
+   "pages": [
+    4
+   ],
+   "quote": "Exit Load - Nil",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI ELSS Tax Saver Fund",
+   "category": "ELSS",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "₹500 (minimum amount for weekly, monthly, daily SIPs)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-elss-tax-saver-fund.pdf?sfvrsn=6f8f418e_4",
+   "pages": [
+    42
+   ],
+   "quote": "Minimum amount for weekly SIP - ₹500 and in multiples of ₹500 thereafter (subject to lock in period of 3 years from the date of allotment).",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI ELSS Tax Saver Fund",
+   "category": "ELSS",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹500",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-elss-tax-saver-fund.pdf?sfvrsn=6f8f418e_4",
+   "pages": [
+    4
+   ],
+   "quote": "Minimum Application ₹500/- & in multiples of ₹500 thereafter",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI ELSS Tax Saver Fund",
+   "category": "ELSS",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "3 years",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-elss-tax-saver-fund.pdf?sfvrsn=6f8f418e_4",
+   "pages": [
+    3
+   ],
+   "quote": "subject to completion of statutory lock in period of 3 years from the date of allotment",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI ELSS Tax Saver Fund",
+   "category": "ELSS",
+   "field": "aum",
+   "label": "AUM",
+   "value": "29,858.97 Cr",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf",
+   "pages": [
+    16
+   ],
+   "quote": "AUM as on 30/10/2026: ` 29,858.97 Cr",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Flexicap Fund",
+   "category": "Flexi Cap",
+   "field": "category",
+   "label": "Category",
+   "value": "Equity - Flexi Cap Fund",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-flexicap-fund.pdf?sfvrsn=61aca6fd_2",
+   "pages": [
+    3
+   ],
+   "quote": "Category of the Scheme ; Equity - Flexi Cap Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Flexicap Fund",
+   "category": "Flexi Cap",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "BSE 500 Index TRI",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-flexicap-fund.pdf?sfvrsn=61aca6fd_2",
+   "pages": [
+    3
+   ],
+   "quote": "The scheme would be benchmarked against the BSE 500 Index TRI.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Flexicap Fund",
+   "category": "Flexi Cap",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-flexicap-fund.pdf?sfvrsn=61aca6fd_2",
+   "pages": [
+    1
+   ],
+   "quote": "rowth The risk of the scheme is Very High The risk",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Flexicap Fund",
+   "category": "Flexi Cap",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": "1.24% (Direct Plan)",
+   "plan": "Direct",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf",
+   "pages": [
+    18
+   ],
+   "quote": "Direct 1.24%",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Flexicap Fund",
+   "category": "Flexi Cap",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "For exit on or before 30 days from the date of allotment – 0.10%; For exit after 30 days – Nil",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-flexicap-fund.pdf?sfvrsn=485868a8_2",
+   "pages": [
+    9
+   ],
+   "quote": "Exit Load: For exit on or before 30 days from the date of allotment - 0.10% For exit after 30 days from the date of allotment- Nil",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Flexicap Fund",
+   "category": "Flexi Cap",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "₹1000 & in multiples of Re. 1 thereafter for minimum 6 months or Minimum ₹500 & in multiples of Re. 1 thereafter for minimum 12 months",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-flexicap-fund.pdf?sfvrsn=61aca6fd_2",
+   "pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "quote": "Monthly - Minimum ₹1000 & in multiples of Re. 1 thereafter for minimum 6 months or Minimum ₹500 & in multiples of Re. 1 thereafter for minimum 12 months",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Flexicap Fund",
+   "category": "Flexi Cap",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹1,000 and in multiples of Re.1 thereafter",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-flexicap-fund.pdf?sfvrsn=485868a8_2",
+   "pages": [
+    7
+   ],
+   "quote": "Purchase ₹1000/- and in multiples of Re. 1 thereafter",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Flexicap Fund",
+   "category": "Flexi Cap",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Flexicap Fund",
+   "category": "Flexi Cap",
+   "field": "aum",
+   "label": "AUM",
+   "value": "₹21,635.06 Cr as on 30/10/2026",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf",
+   "pages": [
+    18
+   ],
+   "quote": "AUM as on 30/10/2026: ` 21,635.06 Cr",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Large Cap Fund",
+   "category": "Large Cap",
+   "field": "category",
+   "label": "Category",
+   "value": "Equity - Large Cap Fund",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf?sfvrsn=e1d23c61_2",
+   "pages": [
+    3
+   ],
+   "quote": "Category of the Scheme ; Equity - Large Cap Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Large Cap Fund",
+   "category": "Large Cap",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "BSE 100 Index TRI",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf?sfvrsn=d8f1e840_2",
+   "pages": [
+    8
+   ],
+   "quote": "Benchmark Index | BSE 100 Index TRI",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Large Cap Fund",
+   "category": "Large Cap",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf?sfvrsn=d8f1e840_2",
+   "pages": [
+    1
+   ],
+   "quote": "METER The risk of the scheme is Very High *Inves",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Large Cap Fund",
+   "category": "Large Cap",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": "0.89%",
+   "plan": "Direct",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf",
+   "pages": [
+    8
+   ],
+   "quote": "Direct 0.89%",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Large Cap Fund",
+   "category": "Large Cap",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "For exit within 30 days from the date of allotment - 0.25%; For exit after 30 days and within 90 days from the date of allotment - 0.10%; For exit after 90 days from the date of allotment - Nil",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf?sfvrsn=d8f1e840_2",
+   "pages": [
+    9
+   ],
+   "quote": "Continuous Offer Exit Load: For exit within 30 days from the date of allotment - 0.25%; For exit after 30 days and within 90 days from the date of allotment - 0.10% For exit after 90 days from the date of allotment - Nil.",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Large Cap Fund",
+   "category": "Large Cap",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "Monthly: ₹1,000 (min. 6 instalments) or ₹500 (min. 12 instalments)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf?sfvrsn=e1d23c61_2",
+   "pages": [
+    49
+   ],
+   "quote": "Monthly - Minimum ₹1000 & in multiples of Re. 1 thereafter for minimum 6 months or Minimum ₹500 & in multiples of Re. 1 thereafter for minimum 12 months",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Large Cap Fund",
+   "category": "Large Cap",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹5,000",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-large-cap-fund-(formerly-known-as-bluechip-fund).pdf?sfvrsn=d8f1e840_2",
+   "pages": [
+    8
+   ],
+   "quote": "Purchase ₹5000/- and in multiples of Re. 1 thereafter",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Large Cap Fund",
+   "category": "Large Cap",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Large Cap Fund",
+   "category": "Large Cap",
+   "field": "aum",
+   "label": "AUM",
+   "value": "52,416.37 Cr",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf",
+   "pages": [
+    8
+   ],
+   "quote": "AUM as on 30/10/2026: ` 52,416.37 Cr",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Liquid Fund",
+   "category": "Liquid",
+   "field": "category",
+   "label": "Category",
+   "value": "Debt - Liquid Fund",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-liquid-fund.pdf?sfvrsn=4ed53634_2",
+   "pages": [
+    3
+   ],
+   "quote": "II. Category of the Scheme Debt - Liquid Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Liquid Fund",
+   "category": "Liquid",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "NIFTY Liquid Index A-I",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-liquid-fundeca63dbd86fc4b088cbc0e5ac2aa9e5e.pdf?sfvrsn=645a76eb_2",
+   "pages": [
+    9
+   ],
+   "quote": "Benchmark Index | NIFTY Liquid Index A-I",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Liquid Fund",
+   "category": "Liquid",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Low To Moderate",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-liquid-fundeca63dbd86fc4b088cbc0e5ac2aa9e5e.pdf?sfvrsn=645a76eb_2",
+   "pages": [
+    1
+   ],
+   "quote": "METER The risk of the scheme is Low to Moderate Mode",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Liquid Fund",
+   "category": "Liquid",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": "0.20%",
+   "plan": "Direct",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf",
+   "pages": [
+    96
+   ],
+   "quote": "Direct: 0.20%",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Liquid Fund",
+   "category": "Liquid",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "Day 1 0.0070%, Day 2 0.0065%, Day 3 0.0060%, Day 4 0.0055%, Day 5 0.0050%, Day 6 0.0045%, Day 7 onwards NIL",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-liquid-fundeca63dbd86fc4b088cbc0e5ac2aa9e5e.pdf?sfvrsn=645a76eb_2",
+   "pages": [
+    11
+   ],
+   "quote": "Day 1 0.0070% Day 2 0.0065% Day 3 0.0060% Day 4 0.0055% Day 5 0.0050% Day 6 0.0045% Day 7 Onwards NIL",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Liquid Fund",
+   "category": "Liquid",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "₹1,000 (weekly & monthly)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/sid---sbi-liquid-fund.pdf?sfvrsn=4ed53634_2",
+   "pages": [
+    60
+   ],
+   "quote": "Weekly & Monthly frequency: ₹1,000",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Liquid Fund",
+   "category": "Liquid",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹500",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-30",
+   "url": "https://www.sbimf.com/docs/default-source/sif-forms/kim---sbi-liquid-fundeca63dbd86fc4b088cbc0e5ac2aa9e5e.pdf?sfvrsn=645a76eb_2",
+   "pages": [
+    9
+   ],
+   "quote": "Purchase ₹500/-",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Liquid Fund",
+   "category": "Liquid",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Liquid Fund",
+   "category": "Liquid",
+   "field": "aum",
+   "label": "AUM",
+   "value": "90,214.76 Cr as on 30/10/2026",
+   "plan": "All",
+   "source_type": "Factsheet",
+   "doc_date": "2026-10-31",
+   "url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf",
+   "pages": [
+    96
+   ],
+   "quote": "AUM as on 30/10/2026: ` 90,214.76 Cr",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Nifty Index Fund",
+   "category": "Index",
+   "field": "category",
+   "label": "Category",
+   "value": "Index Fund - Equity Fund",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-04",
+   "url": "https://www.sbimf.com/docs/default-source/default-library/sid---sbi-nifty-index-fund1550df71f3834ce1a2a5b18b6d064852.pdf?sfvrsn=57d393c2_0",
+   "pages": [
+    3
+   ],
+   "quote": "Index Fund - Equity Fund",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Nifty Index Fund",
+   "category": "Index",
+   "field": "benchmark",
+   "label": "Benchmark",
+   "value": "Nifty 50 TRI",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-04",
+   "url": "https://www.sbimf.com/docs/default-source/default-library/kim---sbi-nifty-index-fund27b5c6bae61e4006943fb62a15107565.pdf?sfvrsn=77ab86d9_0",
+   "pages": [
+    8
+   ],
+   "quote": "Nifty 50 TRI",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Nifty Index Fund",
+   "category": "Index",
+   "field": "riskometer",
+   "label": "Riskometer",
+   "value": "Very High",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-04",
+   "url": "https://www.sbimf.com/docs/default-source/default-library/sid---sbi-nifty-index-fund1550df71f3834ce1a2a5b18b6d064852.pdf?sfvrsn=57d393c2_0",
+   "pages": [
+    1
+   ],
+   "quote": "te on Tho risk of the scheme is Very High *Inves",
+   "method": "OCR of the official riskometer image",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Nifty Index Fund",
+   "category": "Index",
+   "field": "expense_ratio",
+   "label": "Expense ratio (Direct plan)",
+   "value": null,
+   "plan": "Direct",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not found in the documents",
+   "fallback_url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf"
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Nifty Index Fund",
+   "category": "Index",
+   "field": "exit_load",
+   "label": "Exit load",
+   "value": "For exit within 15 days from the date of allotment - 0.20%; For exit on or after 15 days from the date of allotment - Nil",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-04",
+   "url": "https://www.sbimf.com/docs/default-source/default-library/sid---sbi-nifty-index-fund1550df71f3834ce1a2a5b18b6d064852.pdf?sfvrsn=57d393c2_0",
+   "pages": [
+    4,
+    5
+   ],
+   "quote": "Exit load: - For exit within 15 days from the date of allotment - 0.20% - For exit on or after 15 days from the date of allotment - Nil",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Nifty Index Fund",
+   "category": "Index",
+   "field": "min_sip",
+   "label": "Minimum SIP",
+   "value": "Monthly: ₹1,000 (min. 6 instalments) or ₹500 (min. 12 instalments)",
+   "plan": "All",
+   "source_type": "SID",
+   "doc_date": "2026-11-04",
+   "url": "https://www.sbimf.com/docs/default-source/default-library/sid---sbi-nifty-index-fund1550df71f3834ce1a2a5b18b6d064852.pdf?sfvrsn=57d393c2_0",
+   "pages": [
+    50
+   ],
+   "quote": "Monthly - Minimum ₹1000 & in multiples of Re. 1 thereafter for minimum 6 months or Minimum ₹500 & in multiples of Re. 1 thereafter for minimum 12 months",
+   "method": "Manual review against the PDF page",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Nifty Index Fund",
+   "category": "Index",
+   "field": "min_lumpsum",
+   "label": "Minimum lump sum",
+   "value": "₹5000",
+   "plan": "All",
+   "source_type": "KIM",
+   "doc_date": "2026-11-04",
+   "url": "https://www.sbimf.com/docs/default-source/default-library/kim---sbi-nifty-index-fund27b5c6bae61e4006943fb62a15107565.pdf?sfvrsn=77ab86d9_0",
+   "pages": [
+    8
+   ],
+   "quote": "Minimum Application Amount | Purchases Additional Purchases Redemptions Purchase Additional Purchase Redemption ₹5000/-",
+   "method": "LLM extraction, quote verified in source",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Nifty Index Fund",
+   "category": "Index",
+   "field": "lock_in",
+   "label": "Lock-in",
+   "value": "None (no lock-in)",
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not applicable",
+   "fallback_url": null
+  },
+  {
+   "amc": "SBI",
+   "scheme": "SBI Nifty Index Fund",
+   "category": "Index",
+   "field": "aum",
+   "label": "AUM",
+   "value": null,
+   "plan": "All",
+   "source_type": null,
+   "doc_date": null,
+   "url": null,
+   "pages": null,
+   "quote": null,
+   "method": "Not found in the documents",
+   "fallback_url": "https://www.sbimf.com/docs/default-source/scheme-factsheets/all-sbimf-schemes-factsheet-october-2026.pdf"
+  }
+ ]
+}

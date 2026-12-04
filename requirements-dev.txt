@@ -1,0 +1,6 @@
+# Rebuilding the index (Phases 1-3, 7) and tests
+-r requirements.txt
+pdfplumber
+pypdf
+pytest
+httpx

@@ -1,0 +1,92 @@
+{
+ "note": "Steps are taken only from the cited official pages (read 4-5 Dec 2026). The app never asks for PAN, folio, email or phone.",
+ "guides": [
+  {
+   "id": "capital_gains",
+   "title": "Capital-gains statement",
+   "keywords": [
+    "capital gain",
+    "capital-gain",
+    "capital gains",
+    "tax statement",
+    "itr",
+    "tax report"
+   ],
+   "amc": null,
+   "answer": "You can request a consolidated capital-gains report for a financial year from the registrars CAMS or KFintech; it is emailed to your registered email ID and is password-protected. You can also get it from each fund house's website, from your distributor platform's tax or reports section, or as a CAS in the capital-gains format.",
+   "steps": [
+    "Go to the registrar's website (CAMS or KFintech).",
+    "Enter your PAN and registered email ID there (not here) and choose the financial year.",
+    "The consolidated capital-gains report arrives by email; it is password-protected.",
+    "Alternatives: each AMC's website, your distributor platform's tax/reports section, or a CAS in the capital-gains format."
+   ],
+   "source_title": "HDFC Mutual Fund — How to get a capital gain statement",
+   "source_url": "https://www.hdfcfund.com/learners-corner/beginner/how-get-capital-gain-statement-mutual-fund-schemes-india",
+   "date": "2026-07-03"
+  },
+  {
+   "id": "cas",
+   "title": "Consolidated Account Statement (CAS)",
+   "keywords": [
+    "cas",
+    "consolidated account",
+    "all my funds",
+    "all funds",
+    "holdings",
+    "transaction",
+    "transactions",
+    "tax proof",
+    "80c"
+   ],
+   "amc": null,
+   "answer": "A CAS shows your current holdings across all mutual funds. The registrars CAMS and KFintech email it (e-CAS) to the email ID registered with your funds, and on MFCentral you can choose a Summary or Detailed CAS for the current or previous financial year or a period of up to 365 days.",
+   "steps": [
+    "Request an e-CAS on the CAMS or KFintech website; it is sent to your registered email.",
+    "Or sign up on MFCentral (CAMS + KFintech portal) and download a Summary or Detailed CAS.",
+    "Choose the period: current financial year, previous financial year, or up to 365 days."
+   ],
+   "source_title": "AMFI — Download Consolidated Account Statement (CAS)",
+   "source_url": "https://www.amfiindia.com/online-center/download-cas",
+   "date": null
+  },
+  {
+   "id": "hdfc_account_statement",
+   "title": "HDFC Mutual Fund account statement",
+   "keywords": [
+    "statement",
+    "account statement",
+    "hdfc statement"
+   ],
+   "amc": "HDFC",
+   "answer": "HDFC Mutual Fund's Download Statement page sends a PAN-based statement (all folios linked to your PAN) or a folio-based statement after OTP verification; you choose the duration, which defaults to the current financial year. HDFC's FAQ says there is no charge for it.",
+   "steps": [
+    "Open HDFC Mutual Fund's Consolidated Account Statement page.",
+    "Choose PAN-based or folio-based, and enter it there (not here).",
+    "Verify with the OTP and pick the duration (default: current financial year).",
+    "Submit; the statement is emailed."
+   ],
+   "source_title": "HDFC Mutual Fund — Consolidated Account Statement",
+   "source_url": "https://www.hdfcfund.com/services/consolidated-account-statement",
+   "date": null
+  },
+  {
+   "id": "account_statement",
+   "title": "Account statement (any fund house)",
+   "keywords": [
+    "statement",
+    "account statement",
+    "transaction statement",
+    "transaction history"
+   ],
+   "amc": null,
+   "answer": "For an account statement across your mutual funds, request a CAS from the registrars CAMS or KFintech (emailed to your registered email ID) or download a Summary or Detailed CAS on MFCentral. AMFI's page links all three.",
+   "steps": [
+    "Request an e-CAS on the CAMS or KFintech website (sent to your registered email).",
+    "Or download a Detailed CAS on MFCentral for the period you need."
+   ],
+   "source_title": "AMFI — Download Consolidated Account Statement (CAS)",
+   "source_url": "https://www.amfiindia.com/online-center/download-cas",
+   "date": null
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+  "summary": {
+    "documents": 32,
+    "pages": 1953,
+    "failed_pages": 0,
+    "fallback_pages": 0,
+    "empty_pages": 4,
+    "tables": 5303,
+    "chars": 6853415,
+    "seconds": 186.2
+  },
+  "documents": [
+    {
+      "doc_id": "hdfc-large-cap-fund-kim",
+      "pages": 21,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 17,
+      "chars": 54410,
+      "repeated_lines_removed": 1,
+      "seconds": 1.6
+    },
+    {
+      "doc_id": "hdfc-large-cap-fund-sid",
+      "pages": 65,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 54,
+      "chars": 163364,
+      "repeated_lines_removed": 1,
+      "seconds": 5.2
+    },
+    {
+      "doc_id": "hdfc-flexi-cap-fund-kim",
+      "pages": 20,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 15,
+      "chars": 53729,
+      "repeated_lines_removed": 1,
+      "seconds": 1.8
+    },
+    {
+      "doc_id": "hdfc-flexi-cap-fund-sid",
+      "pages": 63,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 54,
+      "chars": 164409,
+      "repeated_lines_removed": 1,
+      "seconds": 4.9
+    },
+    {
+      "doc_id": "hdfc-elss-tax-saver-fund-kim",
+      "pages": 19,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 15,
+      "chars": 49612,
+      "repeated_lines_removed": 1,
+      "seconds": 1.4
+    },
+    {
+      "doc_id": "hdfc-elss-tax-saver-fund-sid",
+      "pages": 63,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 53,
+      "chars": 158564,
+      "repeated_lines_removed": 1,
+      "seconds": 5.0
+    },
+    {
+      "doc_id": "hdfc-nifty-50-index-fund-kim",
+      "pages": 20,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 21,
+      "chars": 51410,
+      "repeated_lines_removed": 1,
+      "seconds": 2.0
+    },
+    {
+      "doc_id": "hdfc-nifty-50-index-fund-sid",
+      "pages": 65,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 59,
+      "chars": 152940,
+      "repeated_lines_removed": 1,
+      "seconds": 4.9
+    },
+    {
+      "doc_id": "hdfc-liquid-fund-kim",
+      "pages": 24,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 21,
+      "chars": 56915,
+      "repeated_lines_removed": 1,
+      "seconds": 1.8
+    },
+    {
+      "doc_id": "hdfc-liquid-fund-sid",
+      "pages": 71,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 65,
+      "chars": 184897,
+      "repeated_lines_removed": 1,
+      "seconds": 5.6
+    },
+    {
+      "doc_id": "hdfc-factsheet",
+      "pages": 136,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 1241,
+      "chars": 569188,
+      "repeated_lines_removed": 0,
+      "seconds": 57.1
+    },
+    {
+      "doc_id": "sbi-large-cap-fund-kim",
+      "pages": 14,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 25,
+      "chars": 35987,
+      "repeated_lines_removed": 0,
+      "seconds": 1.2
+    },
+    {
+      "doc_id": "sbi-large-cap-fund-sid",
+      "pages": 91,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 75,
+      "chars": 275909,
+      "repeated_lines_removed": 0,
+      "seconds": 9.5
+    },
+    {
+      "doc_id": "sbi-flexicap-fund-kim",
+      "pages": 14,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 26,
+      "chars": 36647,
+      "repeated_lines_removed": 1,
+      "seconds": 1.9
+    },
+    {
+      "doc_id": "sbi-flexicap-fund-sid",
+      "pages": 91,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 70,
+      "chars": 277280,
+      "repeated_lines_removed": 0,
+      "seconds": 8.4
+    },
+    {
+      "doc_id": "sbi-elss-tax-saver-fund-kim",
+      "pages": 13,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 22,
+      "chars": 34029,
+      "repeated_lines_removed": 0,
+      "seconds": 1.6
+    },
+    {
+      "doc_id": "sbi-elss-tax-saver-fund-sid",
+      "pages": 77,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 58,
+      "chars": 241198,
+      "repeated_lines_removed": 0,
+      "seconds": 8.2
+    },
+    {
+      "doc_id": "sbi-nifty-index-fund-kim",
+      "pages": 14,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 28,
+      "chars": 39205,
+      "repeated_lines_removed": 0,
+      "seconds": 1.1
+    },
+    {
+      "doc_id": "sbi-nifty-index-fund-sid",
+      "pages": 95,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 78,
+      "chars": 270599,
+      "repeated_lines_removed": 0,
+      "seconds": 9.2
+    },
+    {
+      "doc_id": "sbi-liquid-fund-kim",
+      "pages": 16,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 30,
+      "chars": 37916,
+      "repeated_lines_removed": 1,
+      "seconds": 1.9
+    },
+    {
+      "doc_id": "sbi-liquid-fund-sid",
+      "pages": 93,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 75,
+      "chars": 273930,
+      "repeated_lines_removed": 0,
+      "seconds": 9.3
+    },
+    {
+      "doc_id": "sbi-factsheet",
+      "pages": 147,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [
+        146
+      ],
+      "tables": 1426,
+      "chars": 577813,
+      "repeated_lines_removed": 0,
+      "seconds": 33.2
+    },
+    {
+      "doc_id": "icici-prudential-large-cap-fund-kim",
+      "pages": 36,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 79,
+      "chars": 258324,
+      "repeated_lines_removed": 0,
+      "seconds": 9.5
+    },
+    {
+      "doc_id": "icici-prudential-large-cap-fund-sid",
+      "pages": 87,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [
+        87
+      ],
+      "tables": 82,
+      "chars": 195032,
+      "repeated_lines_removed": 2,
+      "seconds": 7.7
+    },
+    {
+      "doc_id": "icici-prudential-flexi-cap-fund-kim",
+      "pages": 34,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 80,
+      "chars": 256692,
+      "repeated_lines_removed": 0,
+      "seconds": 10.4
+    },
+    {
+      "doc_id": "icici-prudential-flexi-cap-fund-sid",
+      "pages": 87,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 87,
+      "chars": 197427,
+      "repeated_lines_removed": 2,
+      "seconds": 7.4
+    },
+    {
+      "doc_id": "icici-prudential-elss-tax-saver-fund-kim",
+      "pages": 34,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 80,
+      "chars": 243973,
+      "repeated_lines_removed": 0,
+      "seconds": 7.4
+    },
+    {
+      "doc_id": "icici-prudential-elss-tax-saver-fund-sid",
+      "pages": 74,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 70,
+      "chars": 175624,
+      "repeated_lines_removed": 2,
+      "seconds": 6.7
+    },
+    {
+      "doc_id": "icici-prudential-nifty-50-index-fund-sid",
+      "pages": 82,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 75,
+      "chars": 194621,
+      "repeated_lines_removed": 2,
+      "seconds": 7.4
+    },
+    {
+      "doc_id": "icici-prudential-liquid-fund-kim",
+      "pages": 34,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 82,
+      "chars": 242243,
+      "repeated_lines_removed": 0,
+      "seconds": 7.5
+    },
+    {
+      "doc_id": "icici-prudential-liquid-fund-sid",
+      "pages": 68,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [],
+      "tables": 63,
+      "chars": 167997,
+      "repeated_lines_removed": 2,
+      "seconds": 6.1
+    },
+    {
+      "doc_id": "icici-factsheet",
+      "pages": 185,
+      "failed_pages": [],
+      "fallback_pages": [],
+      "empty_pages": [
+        1,
+        185
+      ],
+      "tables": 1077,
+      "chars": 1161531,
+      "repeated_lines_removed": 0,
+      "seconds": 53.9
+    }
+  ]
+}
