@@ -6,7 +6,7 @@ Groww More answers factual questions about 15 mutual fund schemes from 3 AMCs (*
 
 > Independent student prototype. Not affiliated with or endorsed by Groww, SBI Mutual Fund, ICICI Prudential Mutual Fund or HDFC Mutual Fund.
 
-- **Prototype:** `<live Vercel URL — added after deployment>`
+- **Prototype:** **https://groww-more-ten.vercel.app** · [GitHub](https://github.com/jesse130695/groww-more)
 - **Deliverables:** [sources.csv](docs/sources.csv) · [sources.md](docs/sources.md) · [sample Q&A](docs/sample_qna.md) · [disclaimer](docs/disclaimer.md) · [evaluation report](eval/report.md)
 
 ## Scope
