@@ -201,6 +201,7 @@ Answer: Question → Guardrails → Facts table → 4 Retrieval (ChromaDB)
 - **Trust elements:** the facts-only badge, a footer disclaimer, an independence note and a list of every source document with its date.
 - **Responsive:** works on desktop and on mobile (375 px).
 - **Branding:** no Groww logo, colours or wordmark.
+- **Screens:** Appendix C shows every screen of the live prototype.
 
 ## 9. Technology
 
@@ -299,3 +300,23 @@ The acceptance test is a set of 45 questions, run against the live model.
 | SID | Scheme Information Document: the full scheme rulebook |
 | SIP | Systematic Investment Plan: investing a fixed amount regularly |
 | TER | Total Expense Ratio: the yearly cost of running the fund |
+
+
+## Appendix C — Screens
+
+Screens from the live prototype at https://groww-more-ten.vercel.app (5 December 2026).
+
+<figure><img src="prd_screens/c_1_home.png"><figcaption>C1. Home: welcome line, the three fund houses, example questions and the facts-only note</figcaption></figure>
+
+<figure><img src="prd_screens/c_2_fact_card.png"><figcaption>C2. Scheme fact card: nine fields, each with its source document and date</figcaption></figure>
+
+<figure><img src="prd_screens/c_3_answer_refusal_typeahead.png"><figcaption>C3. Chat: a fact answer with source pill and date, an advice refusal with the AMFI link, and typeahead</figcaption></figure>
+
+<figure><img src="prd_screens/c_4_compare.png"><figcaption>C4. Compare tab: two schemes side by side, each value with its own source and date; no returns</figcaption></figure>
+
+<figure><img src="prd_screens/c_5_statements.png"><figcaption>C5. Statements tab: step-by-step guides, each from one cited official page</figcaption></figure>
+
+<figure><img src="prd_screens/c_6_sources.png"><figcaption>C6. Sources drawer: every document the assistant reads, with its date</figcaption></figure>
+
+<figure class="mobile"><img src="prd_screens/c_7_mobile.png"><figcaption>C7. Mobile (375 px): fact card (left) and a lock-in answer (right)</figcaption></figure>
+
